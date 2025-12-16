@@ -1,0 +1,530 @@
+[
+  {
+    "event_fingerprint": "a64dcee559c0e2740a91001abf035add",
+    "society_handle": "spanishsocietyuom",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Relaxed Weekend Run and Coffee",
+    "location": "St. Peter\u2019s Square and Embankment Caf\u00e9 Co. Riverview",
+    "start_time": "2025-12-07T12:00:00",
+    "first_seen_at": "2025-12-05T04:17:32.142965",
+    "post_ids": [
+      "DRzPSXxjP1H"
+    ]
+  },
+  {
+    "event_fingerprint": "749fd7aacea0369d79ff606a34b0e93b",
+    "society_handle": "uompowerlifting",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Powerlifting Seminar",
+    "location": null,
+    "start_time": "2025-12-07T12:00:00Z",
+    "first_seen_at": "2025-12-05T04:09:01.674008",
+    "post_ids": [
+      "DRfc3NzDuja"
+    ]
+  },
+  {
+    "event_fingerprint": "df396e1883e0f28a96b3f6ceca3d5836",
+    "society_handle": "swingdancemcr",
+    "society_name": "Swing Dance Society",
+    "title": "Swing Christmas Dinner and Social",
+    "location": "Revolution Oxford and Club Academy, UoM SU",
+    "start_time": "2025-12-07T15:00:00+00:00",
+    "first_seen_at": "2025-12-04T15:49:46.734712",
+    "post_ids": [
+      "DRAUA5yDA75"
+    ]
+  },
+  {
+    "event_fingerprint": "8ab50a8f2c8f47b666a7ff6e62d9a76c",
+    "society_handle": "uomplasticsurgery",
+    "society_name": "Plastic & Reconstructive Surgery",
+    "title": "Suture & Snack Workshop",
+    "location": "SU NEST",
+    "start_time": "2025-12-07T16:30:00+00:00",
+    "first_seen_at": "2025-12-05T04:10:46.035535",
+    "post_ids": [
+      "DRzWjHBDNWR"
+    ]
+  },
+  {
+    "event_fingerprint": "ca886e8f1dd25a67950757fc2ba04bef",
+    "society_handle": "uomphilsoc",
+    "society_name": "Philosophy Society",
+    "title": "Discussion on the Nature of Desire",
+    "location": "UniPlace 2.218",
+    "start_time": "2025-12-07T17:00:00Z",
+    "first_seen_at": "2025-12-05T04:01:43.885597",
+    "post_ids": [
+      "DRr9J5WDRzK"
+    ]
+  },
+  {
+    "event_fingerprint": "5b7abb995bfbf7dfcc62484da75dc92a",
+    "society_handle": "bamedical",
+    "society_name": "University of Manchester Students' Union",
+    "title": "BAMEmedical Year 3 Summary Sessions",
+    "location": "University Place, Room 4.209",
+    "start_time": "2025-12-08T18:00:00",
+    "first_seen_at": "2025-12-05T04:10:24.444412",
+    "post_ids": [
+      "DRzxP8XjFN6"
+    ]
+  },
+  {
+    "event_fingerprint": "24d753e785a394dad40e16a25a219f67",
+    "society_handle": "uompanto",
+    "society_name": "Pantomime Society",
+    "title": "JACK & THE BEANSTALK",
+    "location": null,
+    "start_time": "2025-12-08T19:00:00Z",
+    "first_seen_at": "2025-12-05T04:07:15.832251",
+    "post_ids": [
+      "DRpj5KTAlbX"
+    ]
+  },
+  {
+    "event_fingerprint": "6c94d3221ab7b2824d883b84995cfac7",
+    "society_handle": "manchesterfop",
+    "society_name": "Friends of Palestine",
+    "title": "Demonstration Against UoM's Partnership with TAU",
+    "location": "Whitworth Arch",
+    "start_time": "2025-12-09T00:00:00Z",
+    "first_seen_at": "2025-12-05T16:30:17.760545",
+    "post_ids": [
+      "DR2eZr2jMFx"
+    ]
+  },
+  {
+    "event_fingerprint": "61c4096b71e8775610d3bc85a4a565ca",
+    "society_handle": "gdgoncampusmanchester",
+    "society_name": "Google Developer Group On Campus",
+    "title": "Exciting Tech Workshop: Gemini CLI for Agentic Architecture",
+    "location": "Kilburn TH 1.4",
+    "start_time": "2025-12-09T13:00:00+00:00",
+    "first_seen_at": "2025-12-05T16:31:07.700916",
+    "post_ids": [
+      "DR0AsMNDFKi"
+    ]
+  },
+  {
+    "event_fingerprint": "0f97b62c47a0dd319a5113b52e39a488",
+    "society_handle": "ukrsocmcr",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Huge Ukrainian Buffet Event",
+    "location": "532 Bar + Kitchen",
+    "start_time": "2025-12-09T15:00:00",
+    "first_seen_at": "2025-12-05T16:33:44.710909",
+    "post_ids": [
+      "DRxWjqmjJRa"
+    ]
+  },
+  {
+    "event_fingerprint": "89fa703571e6dc755c14fb3649837f88",
+    "society_handle": "sobss_uom",
+    "society_name": "Biological Sciences",
+    "title": "The 1% Club Quiz Night",
+    "location": "Sam Alex Lecture Theatre",
+    "start_time": "2025-12-09T17:30:00",
+    "first_seen_at": "2025-12-05T04:03:25.186953",
+    "post_ids": [
+      "DRnXPFVDOU3"
+    ]
+  },
+  {
+    "event_fingerprint": "5c2328f51a9bcd0987cbcde6baf003f8",
+    "society_handle": "unicsmcr",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Festive Christmas Quiz Social",
+    "location": "Victoria Park Bar",
+    "start_time": "2025-12-09T19:00:00+00:00",
+    "first_seen_at": "2025-12-05T04:04:59.010322",
+    "post_ids": [
+      "DRwf9BQjSd2"
+    ]
+  },
+  {
+    "event_fingerprint": "ffa53aaf4a2c1c6d5e040783f5daf5f3",
+    "society_handle": "accelerate_meco",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Accelerate ME Christmas Social",
+    "location": "The Loft",
+    "start_time": "2025-12-09T20:00:00",
+    "first_seen_at": "2025-12-04T15:46:41.280192",
+    "post_ids": [
+      "DRumJCPAmv-"
+    ]
+  },
+  {
+    "event_fingerprint": "ec9160bb5ad9175ace7e29a6889aaa26",
+    "society_handle": "spanishsocietyuom",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Christmas Dinner",
+    "location": "La Bandera, Manchester",
+    "start_time": "2025-12-09T20:00:00Z",
+    "first_seen_at": "2025-12-05T04:17:36.772147",
+    "post_ids": [
+      "DRuICWBjHnT"
+    ]
+  },
+  {
+    "event_fingerprint": "2e74b297756a4088962889efb110da77",
+    "society_handle": "uomfolkandceilidh",
+    "society_name": "Folk and Ceilidh",
+    "title": "Last Session of the Year",
+    "location": "Fuel Cafe Bar, Withington",
+    "start_time": "2025-12-10T00:00:00Z",
+    "first_seen_at": "2025-12-05T04:06:04.143163",
+    "post_ids": [
+      "DRznwkJjGx6"
+    ]
+  },
+  {
+    "event_fingerprint": "17d5f74834a43a5462792cd7fa204e1b",
+    "society_handle": "physsocuom",
+    "society_name": "PhysSoc",
+    "title": "Seminar on Physics Beyond the Standard Model",
+    "location": null,
+    "start_time": "2025-12-10T00:00:00Z",
+    "first_seen_at": "2025-12-05T04:16:08.866209",
+    "post_ids": [
+      "DR0CdizAAEi"
+    ]
+  },
+  {
+    "event_fingerprint": "5c89181f4c5fb8ed9b5c881b6e5c1b19",
+    "society_handle": "fusefm",
+    "society_name": "Fuse FM",
+    "title": "FUSE Awards",
+    "location": null,
+    "start_time": "2025-12-10T00:00:00Z",
+    "first_seen_at": "2025-12-05T04:19:29.518886",
+    "post_ids": [
+      "DR2Px3MjH8w"
+    ]
+  },
+  {
+    "event_fingerprint": "b85baa40325e2088166e5d47af328c1d",
+    "society_handle": "umces1824",
+    "society_name": "Civil Engineering",
+    "title": "Eco Action Society x UMCES Site Visit",
+    "location": "Manchester MRF (Sharston, M22 4RQ)",
+    "start_time": "2025-12-10T12:15:00+00:00",
+    "first_seen_at": "2025-12-05T04:05:40.375493",
+    "post_ids": [
+      "DRz5cIMDTSD"
+    ]
+  },
+  {
+    "event_fingerprint": "765ee9102f2673a445e15370c92d37cd",
+    "society_handle": "northwestbiotech",
+    "society_name": "North West Biotech Initiative",
+    "title": "NWBI Careers Event",
+    "location": "University of Manchester Students' Union - Academy 3",
+    "start_time": "2025-12-10T13:30:00Z",
+    "first_seen_at": "2025-12-05T04:00:51.983849",
+    "post_ids": [
+      "DR2JUrijLPy"
+    ]
+  },
+  {
+    "event_fingerprint": "978e87433d43d1091c8d1eeec22b35fd",
+    "society_handle": "nasocuom",
+    "society_name": "North African",
+    "title": "NASOC End-of-Semester Social",
+    "location": "Uni Place 4.212, 4.213, 4.214",
+    "start_time": "2025-12-10T18:00:00+00:00",
+    "first_seen_at": "2025-12-05T04:15:35.171855",
+    "post_ids": [
+      "DRze9jyiqjf"
+    ]
+  },
+  {
+    "event_fingerprint": "60ca9dbd162a744368353dd80d5b956e",
+    "society_handle": "manunipharm",
+    "society_name": "Pharmacy Society (MUPS)",
+    "title": "RevisePharma Calculations Masterclass",
+    "location": "Zoom",
+    "start_time": "2025-12-10T18:00:00Z",
+    "first_seen_at": "2025-12-05T03:59:10.028691",
+    "post_ids": [
+      "DRo8Sk2DHlS"
+    ]
+  },
+  {
+    "event_fingerprint": "947508078b5be7a6b6a1fb74ef026a06",
+    "society_handle": "uom.twsoc",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Chicken Run Pub Crawl (Christmas Edition)",
+    "location": "The Great Central - JD Wetherspoon, M14 6NL",
+    "start_time": "2025-12-10T19:30:00",
+    "first_seen_at": "2025-12-05T04:03:55.520284",
+    "post_ids": [
+      "DRz2mqQjHhD"
+    ]
+  },
+  {
+    "event_fingerprint": "5bff076d44a19ec09501db17c868e40f",
+    "society_handle": "ummts",
+    "society_name": "Musical Theatre Society",
+    "title": "Richard O\u2019 Brien\u2019s Rocky Horror Show",
+    "location": "The Student Union Theatre",
+    "start_time": "2025-12-10T19:30:00",
+    "first_seen_at": "2025-12-05T04:06:56.736491",
+    "post_ids": [
+      "DRkVQLrDOdz"
+    ]
+  },
+  {
+    "event_fingerprint": "4fa173f1a6c49366b8b00783a630971c",
+    "society_handle": "manchesterasiansociety",
+    "society_name": "Manchester Asian Society",
+    "title": "DesiBeatz End of Year Party",
+    "location": "Boulevard Manchester",
+    "start_time": "2025-12-11T00:00:00Z",
+    "first_seen_at": "2025-12-04T14:38:26.204995",
+    "post_ids": [
+      "DRxpA6RCKhO"
+    ]
+  },
+  {
+    "event_fingerprint": "af4f57a528e25610955fd0fa57c4c810",
+    "society_handle": "uomgermansoc",
+    "society_name": "German",
+    "title": "Weihnachtsfeier",
+    "location": null,
+    "start_time": "2025-12-11T00:00:00Z",
+    "first_seen_at": "2025-12-04T15:42:21.518640",
+    "post_ids": [
+      "DRuHZfkgpMx"
+    ]
+  },
+  {
+    "event_fingerprint": "bffafa530c0dd1b37b1e0e63784a4be9",
+    "society_handle": "uomitaliansociety",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Christmas Social",
+    "location": "Big Hands Rooftop, opposite Manchester Academy",
+    "start_time": "2025-12-11T00:00:00Z",
+    "first_seen_at": "2025-12-04T15:44:32.916817",
+    "post_ids": [
+      "DR1yrLajAM1"
+    ]
+  },
+  {
+    "event_fingerprint": "e6413914be689eaa945cfe5dc7718494",
+    "society_handle": "lang_soc",
+    "society_name": "Language Society",
+    "title": "Christmas Gingerbread House Building",
+    "location": null,
+    "start_time": "2025-12-11T00:00:00Z",
+    "first_seen_at": "2025-12-04T15:44:44.719375",
+    "post_ids": [
+      "DRuXjmgjCfa"
+    ]
+  },
+  {
+    "event_fingerprint": "7e33462a9e5fa758e11b76b0753c932f",
+    "society_handle": "uomacappella",
+    "society_name": "A Cappella and Beatboxing",
+    "title": "Pitch Perfect Movie Night",
+    "location": "University Place Room 5.212",
+    "start_time": "2025-12-11T18:00:00",
+    "first_seen_at": "2025-12-04T01:30:46.319224",
+    "post_ids": [
+      "DRfw814iPzu"
+    ]
+  },
+  {
+    "event_fingerprint": "e828651e8c2530bb5a3d75225dd2da0c",
+    "society_handle": "manchesterasiansociety",
+    "society_name": "Manchester Asian Society",
+    "title": "ASOC Winter Ball",
+    "location": "The Sheridan, 371 Oldham Rd, Miles Platting, Manchester M40 8RR",
+    "start_time": "2025-12-11T18:00:00",
+    "first_seen_at": "2025-12-04T01:32:51.930824",
+    "post_ids": [
+      "DRCuFEPDO7y"
+    ]
+  },
+  {
+    "event_fingerprint": "241bcbfe812cdda856814ec05813aaf3",
+    "society_handle": "uom_polo",
+    "society_name": "University of Manchester Students' Union",
+    "title": "UMPC Christmas Dinner",
+    "location": "Dukes 92",
+    "start_time": "2025-12-11T18:00:00Z",
+    "first_seen_at": "2025-12-05T04:07:25.853551",
+    "post_ids": [
+      "DRZwbHrjQPK"
+    ]
+  },
+  {
+    "event_fingerprint": "36f7706e7ec0c716a8d4a223490d76a7",
+    "society_handle": "mcrfilsoc",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Christmas Party",
+    "location": "Be at One Bar, 80 Deansgate, Salford, Manchester, M2 2ER",
+    "start_time": "2025-12-11T19:00:00",
+    "first_seen_at": "2025-12-04T01:35:04.269093",
+    "post_ids": [
+      "DRxPMuLjIM3"
+    ]
+  },
+  {
+    "event_fingerprint": "7aa7df3dcb232a1c3407a2c1f0d76000",
+    "society_handle": "mumps.manchester",
+    "society_name": "Medics Paediatric Society (MUMPS)",
+    "title": "MUMPS Guest Lecture by Dr Dave Wright",
+    "location": "Online",
+    "start_time": "2025-12-11T19:00:00Z",
+    "first_seen_at": "2025-12-05T03:58:52.259228",
+    "post_ids": [
+      "DRt-a-SjOEN"
+    ]
+  },
+  {
+    "event_fingerprint": "1bdde79664c9bae86f6b757d0ebad7d1",
+    "society_handle": "manchesterwildernessmedicine",
+    "society_name": "Wilderness Medicine Society",
+    "title": "Wilderness Christmas Dinner",
+    "location": "Withington Public Hall",
+    "start_time": "2025-12-11T19:30:00",
+    "first_seen_at": "2025-12-05T03:59:35.510084",
+    "post_ids": [
+      "DRfJdzAiFFI"
+    ]
+  },
+  {
+    "event_fingerprint": "fa1c3df15cfce3cfaa775717d22b206c",
+    "society_handle": "uom.bsceconomics",
+    "society_name": "BSc Economic",
+    "title": "BSc Economics Christmas Dinner",
+    "location": null,
+    "start_time": "2025-12-12T00:00:00Z",
+    "first_seen_at": "2025-12-04T01:33:02.710180",
+    "post_ids": [
+      "DRzHAlxiJi6"
+    ]
+  },
+  {
+    "event_fingerprint": "1b217cbe36f0f1da29efb333c0520580",
+    "society_handle": "mdssmanc",
+    "society_name": "Dental Students (MDSS)",
+    "title": "Dentistry Didsbury Dozen",
+    "location": "The Didsbury",
+    "start_time": "2025-12-13T15:30:00",
+    "first_seen_at": "2025-12-04T15:46:22.990458",
+    "post_ids": [
+      "DRxYHUjiBEf"
+    ]
+  },
+  {
+    "event_fingerprint": "af95dbbde74a96dece93be3b59e52d6a",
+    "society_handle": "caos.manchester",
+    "society_name": "Choir & Orchestra",
+    "title": "Winter Choir and Orchestra Concert",
+    "location": "Holy Name Church, Oxford Rd, Manchester M13 9PG",
+    "start_time": "2025-12-13T20:00:00",
+    "first_seen_at": "2025-12-05T04:12:15.743079",
+    "post_ids": [
+      "DQ2IFVxDFeK"
+    ]
+  },
+  {
+    "event_fingerprint": "f3d7f7b9ce6028bb2d49c16e29d5d6e9",
+    "society_handle": "caos.manchester",
+    "society_name": "Choir & Orchestra",
+    "title": "Winter Concert 2025",
+    "location": "Holy Name Church, 339 Oxford Road, Manchester M13 9PG",
+    "start_time": "2025-12-13T20:00:00+00:00",
+    "first_seen_at": "2025-12-05T04:12:08.032271",
+    "post_ids": [
+      "DQ_m4OiDNzv"
+    ]
+  },
+  {
+    "event_fingerprint": "dcaf7cac2fe6b3287cf7b299e3999ce2",
+    "society_handle": "easocmanchester",
+    "society_name": "Eastern African",
+    "title": "Independence Day Dance Party",
+    "location": "Avan Lounge M3 1FF",
+    "start_time": "2025-12-13T22:00:00Z",
+    "first_seen_at": "2025-12-05T04:12:56.117325",
+    "post_ids": [
+      "DRphBvhDNed"
+    ]
+  },
+  {
+    "event_fingerprint": "dd743295b0c0ac2c6344aa61ac9c9d78",
+    "society_handle": "uomtabletennis",
+    "society_name": "Table Tennis",
+    "title": "TTC Christmas Social",
+    "location": "Revolution Oxford Road",
+    "start_time": "2025-12-14T18:00:00Z",
+    "first_seen_at": "2025-12-05T16:28:42.353808",
+    "post_ids": [
+      "DRSJQSYCDO6"
+    ]
+  },
+  {
+    "event_fingerprint": "84f5eb66bf7e4af93eebdc0a15bcecee",
+    "society_handle": "uomacappella",
+    "society_name": "A Cappella and Beatboxing",
+    "title": "End of Semester A Cappella Celebration",
+    "location": "Student Union Academy 2",
+    "start_time": "2025-12-15T19:00:00+00:00",
+    "first_seen_at": "2025-12-04T14:38:16.865413",
+    "post_ids": [
+      "DRVoM-viPuS"
+    ]
+  },
+  {
+    "event_fingerprint": "264c597e1a1e9cb6509efaf93f8ae385",
+    "society_handle": "manchestermedsoc",
+    "society_name": "Medical Students Society (Medsoc)",
+    "title": "2026 Graduation Ball",
+    "location": "Midland Hotel",
+    "start_time": "2026-04-11T00:00:00Z",
+    "first_seen_at": "2025-12-05T04:15:05.935055",
+    "post_ids": [
+      "DRaWO3ljoQx"
+    ]
+  },
+  {
+    "event_fingerprint": "a3a3db1dc7fefe55b4fa4909fd95f77e",
+    "society_handle": "uompsychsoc",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Northern Student Psychiatry Conference 2026",
+    "location": "Manchester",
+    "start_time": "2026-04-18T00:00:00Z",
+    "first_seen_at": "2025-12-05T04:16:45.135744",
+    "post_ids": [
+      "DRzpLmWDZT8"
+    ]
+  },
+  {
+    "event_fingerprint": "c21fe558d226513c6c8176814a53d6ff",
+    "society_handle": "uompsychology",
+    "society_name": "University of Manchester Students' Union",
+    "title": "Psychology Ball",
+    "location": null,
+    "start_time": "2026-05-08T00:00:00Z",
+    "first_seen_at": "2025-12-05T04:02:51.354644",
+    "post_ids": [
+      "DQ-BECBDEe6"
+    ]
+  },
+  {
+    "event_fingerprint": "9ca735f09dbd2d8d8c164f3f6c7edae4",
+    "society_handle": "uomnursingsociety",
+    "society_name": "Nursing (NURSOC)",
+    "title": "End of Year Ball 2026",
+    "location": "John Rylands Rooftop Terrace, Manchester Hall Hotel",
+    "start_time": "2026-05-29T19:00:00Z",
+    "first_seen_at": "2025-12-05T04:01:09.529148",
+    "post_ids": [
+      "DQ_pozZlXuW"
+    ]
+  }
+]

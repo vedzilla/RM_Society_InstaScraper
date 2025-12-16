@@ -1,0 +1,11 @@
+{
+  "societies": [
+    {
+      "name": "Example Society 1",
+      "instagram_handle": "example_society_1",
+      "active": true,
+      "keywords": ["event", "meeting", "social", "workshop", "sign up", "register"]
+    }
+  ]
+}
+

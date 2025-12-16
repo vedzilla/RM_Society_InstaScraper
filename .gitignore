@@ -1,0 +1,21 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.db
+*.sqlite
+*.sqlite3
+venv/
+env/
+ENV/
+.venv
+instaloader-session/
+*.session  # Instagram session files (contain login tokens)
+*.log
+scraper.db  # SQLite database
+events_to_export.json  # Temporary export files
+*.png  # Screenshots/debug images
+
